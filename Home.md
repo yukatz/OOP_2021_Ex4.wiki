@@ -1,4 +1,4 @@
-Welcome to the OOP_2021_Ex4 wiki!
+# Welcome to the OOP_2021_Ex4 wiki!
 
 ## Short video of our game
 
