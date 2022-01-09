@@ -1,5 +1,4 @@
 Welcome to the OOP_2021_Ex4 wiki!
 
 
-
-![](file:///C:/Users/Yulia/Downloads/ezgif.com-gif-maker.gif)
+![ezgif com-gif-maker](https://user-images.githubusercontent.com/92925727/148691425-1b3b4c36-1447-41d8-9c2c-f9b527e492ee.gif)
